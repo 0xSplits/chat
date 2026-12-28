@@ -1,6 +1,4 @@
-# CLAUDE.md
-
-Guidance for Claude Code (claude.ai/code) when working in this repository.
+# AGENTS.md
 
 ## Build commands
 
